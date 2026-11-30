@@ -121,6 +121,22 @@ Antes de estudiar persistencia, una implementación como `InMemoryIssueRepositor
 **Fuente oficial:**
 - https://quarkus.io/guides/dev-ui
 
+## 04.5. Migración de Quarkus 3 a Quarkus 4
+
+Esta sesión especial documenta la actualización de las aplicaciones del curso desde Quarkus 3.40.1.1 a Quarkus 4.0.1, antes de continuar con los siguientes temas.
+
+**Demo aislada:** `demos/04-5-quarkus-4-migration/`. Actualizar el proyecto mediante Maven y OpenRewrite, revisar los cambios realizados y verificar su funcionamiento.
+
+**Issue Tracker:** actualizar la versión de Quarkus y comprobar que la aplicación sigue funcionando.
+
+**Video:** [Ver la sesión 04.5 en YouTube](https://youtu.be/zclZgl5Y4i8)
+
+**Material:** [Sesión 04.5](sessions/04-5-quarkus-4-migration/)
+
+**Fuentes oficiales:**
+- https://quarkus.io/guides/update-quarkus
+- https://github.com/quarkusio/quarkus/wiki/Migration-Guide-4.0
+
 ## 05. Configuración con SmallRye Config
 
 **Demo aislada:** `configuration-demo`.

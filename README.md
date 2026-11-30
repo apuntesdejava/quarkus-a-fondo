@@ -33,7 +33,8 @@ Maven es la herramienta principal del curso. La Quarkus CLI no es un requisito.
 | 01 | Qué es Quarkus y qué problema intenta resolver | [YouTube](https://youtu.be/4he5y7Fr2TU?si=ou4iMOlWNRKypFGy) | [Sesión 01](docs/sessions/01-que-es-quarkus/) | Publicada |
 | 02 | Crear un proyecto: Maven, extensiones y estructura | [YouTube](https://youtu.be/Q01st1rf9Kk) | [Sesión 02](docs/sessions/02-crear-un-proyecto/) | Publicada |
 | 03 | Dev Mode y ciclo de desarrollo | [YouTube](https://youtu.be/0nu0taG6tjU) | [Sesión 03](docs/sessions/03-dev-mode/) | Publicada |
-| 04 | Dev UI | — | — | Planificada |
+| 04 | Dev UI | [YouTube](https://youtu.be/BojvQvoStDs) | [Sesión 04](docs/sessions/04-dev-ui/) | Publicada |
+| 04.5 | Migración de Quarkus 3 a Quarkus 4 | [YouTube](https://youtu.be/zclZgl5Y4i8) | [Sesión 04.5](docs/sessions/04-5-quarkus-4-migration/) | Publicada |
 | 05 | Configuración con SmallRye Config | — | — | Planificada |
 | 06 | Perfiles y fuentes de configuración | — | — | Planificada |
 | 07 | CDI esencial: beans, scopes e inyección | — | — | Planificada |
