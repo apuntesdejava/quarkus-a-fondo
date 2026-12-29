@@ -22,12 +22,14 @@ public class GreetingResource {
     @Inject
     GreetingConfig greetingConfig;
 
+    @ConfigProperty(name = "app.environment")
+    String environment;
+
     @GET
     @Produces(MediaType.TEXT_PLAIN)
     public String hello() {
         return message.orElse("La propiedad fue eliminada");
     }
-
 
     @GET
     @Path("/max-length")
@@ -65,5 +67,11 @@ public class GreetingResource {
         return format.prefix() + " " + message + " " + format.suffix();
     }
 
+    @GET
+    @Path("/environment")
+    @Produces(MediaType.TEXT_PLAIN)
+    public String environment() {
+        return "Entorno configurado: " + environment;
+    }
 
 }

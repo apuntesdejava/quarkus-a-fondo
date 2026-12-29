@@ -1,0 +1,5 @@
+**/.idea
+**/target
+
+# Configuración externa local del Issue Tracker
+/issue-tracker/config/
