@@ -13,9 +13,9 @@ public interface IntegrationsConfig {
 
     interface Integration {
         String url();
-
         boolean enabled();
-
         Optional<Integer> timeout();
+
+        Map<String, String> headers();
     }
 }

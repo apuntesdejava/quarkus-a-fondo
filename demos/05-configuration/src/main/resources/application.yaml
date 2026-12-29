@@ -1,0 +1,19 @@
+## YAML Template.
+---
+app:
+  greeting:
+    message: "Hola desde YAML"
+    
+
+  servers:
+    - name: "servidor-yaml-1"
+      host: "localhost"
+    - name: "servidor-yaml-2"
+    
+  integrations:
+    github:
+      url: "https://yaml.github.example"
+      enabled: false
+      headers:
+        Accept: "application/xml"
+        "X-Client.Version": "5.0"
